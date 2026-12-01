@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+
+{% block title %}Login - Pick-a-Recipe{% endblock %}
+
+{% block content %}
+<div class="login-container">
+    <div class="login-card">
+        <div class="login-header">
+            <img src="{{ url_for('static', filename='icons/icon-192x192.png') }}" alt="Pick-a-Recipe" class="logo-image">
+            <h1>Pick-a-Recipe</h1>
+            <p>Extract recipes from social media videos</p>
+        </div>
+
+        {% if local_auth %}
+        <form method="post" action="{{ url_for('auth_local_login') }}" class="login-form">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" autocomplete="username"
+                       autocapitalize="none" spellcheck="false" required autofocus>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password"
+                       autocomplete="current-password" required>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+                <i class="fas fa-right-to-bracket"></i> Sign in
+            </button>
+        </form>
+        {% elif sso_enabled %}
+        <a href="{{ url_for('auth_login') }}" class="btn btn-primary btn-block" style="display:flex; align-items:center; justify-content:center; gap:0.5rem;">
+            <i class="fas fa-fingerprint"></i> Sign in with {{ oidc_provider_name }}
+        </a>
+        {% else %}
+        <p class="form-hint" style="text-align:center;">
+            <i class="fas fa-triangle-exclamation"></i>
+            Single sign-on is not configured on this server. Set
+            <code>OIDC_ISSUER_URL</code>, <code>OIDC_CLIENT_ID</code> and
+            <code>OIDC_CLIENT_SECRET</code>, or drop <code>AUTH_MODE</code> to
+            use local accounts instead.
+        </p>
+        {% endif %}
+
+        <div class="login-footer">
+            <button id="install-btn" class="btn btn-secondary btn-block" style="display: none; margin-top: 1rem;">
+                <i class="fas fa-download"></i>
+                Install App
+            </button>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+    // Show install button when PWA can be installed
+    window.addEventListener('beforeinstallprompt', (e) => {
+        const installBtn = document.getElementById('install-btn');
+        if (installBtn) {
+            installBtn.style.display = 'block';
+            installBtn.addEventListener('click', async () => {
+                if (window.installPWA) {
+                    const installed = await window.installPWA();
+                    if (installed) {
+                        installBtn.style.display = 'none';
+                    }
+                }
+            });
+        }
+    });
+
+    // Hide button if already installed
+    window.addEventListener('appinstalled', () => {
+        const installBtn = document.getElementById('install-btn');
+        if (installBtn) {
+            installBtn.style.display = 'none';
+        }
+    });
+</script>
+{% endblock %}

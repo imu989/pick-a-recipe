@@ -1,0 +1,41 @@
+# Runtime state and credentials
+.env
+.env.*
+!.env.example
+*.env
+*.env.local
+*cookies*.txt
+**/.flask_secret_key
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+**/key.properties
+**/local.properties
+data/
+backups/
+tmp/
+model-cache/
+*.db
+*.db-*
+*.sqlite*
+*.log
+
+# Generated dependencies and outputs
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+ui/frontend/dist/
+mobile/build/
+mobile/.dart_tool/
+mobile/android/.gradle/
+.DS_Store
+
+# Private history backups and independent local work
+*.bundle
+my-playground/
+.codebase-map/

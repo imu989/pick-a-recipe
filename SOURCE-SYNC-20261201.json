@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-01",
+  "source": "workspace application source",
+  "changes": [
+    {
+      "path": "chef.py",
+      "sha256": "fd51f7192e763848a1dc8a7eeb9f8f38605d7c433d55da0473c4eacb6313dade"
+    },
+    {
+      "path": "helpers.py",
+      "sha256": "e40ac154dd892e685d13be6908e336e61971706f0885c4061891f6455bd63480"
+    },
+    {
+      "path": "pipeline.py",
+      "sha256": "2b6bc696316e7d84ee598269491a9a67b9842e4f80b84fe0b6bc2e1231eadd00"
+    },
+    {
+      "path": "scripts/compare_vision_models.py",
+      "sha256": "0cf844148fcf1bc41db573073508f229f0c540b611911be8aba5d364d4e96411"
+    },
+    {
+      "path": "scripts/create_vision_fixtures.ps1",
+      "sha256": "2811c1b4d06caae3cb6d88535784d6897b5f2baee54d456412134686616cd18e"
+    },
+    {
+      "path": "scripts/export_running_source.py",
+      "sha256": "782120c2dd288ccaf4b97511bddad9c5ae19a5cc647bfb6ffe5d06cb3000183c"
+    },
+    {
+      "path": "tests/fixtures/vision-benchmark/cases.json",
+      "sha256": "305695ba98c772897f8361a239b47d3502fb3e4a2cc8d4673f163935429f625e"
+    },
+    {
+      "path": "tests/fixtures/vision-benchmark/clear-japanese.png",
+      "sha256": "6942e71e1cc0e51027c8dd5d795ddf8a6701b3f7cc7960c9797466adb473f393"
+    },
+    {
+      "path": "tests/fixtures/vision-benchmark/groups-and-missing.png",
+      "sha256": "03dabf64287f5a68e73f9ce1f1a82128eb928d641571179ac2290266e7db5cef"
+    },
+    {
+      "path": "tests/fixtures/vision-benchmark/small-range-and-unknown.png",
+      "sha256": "89b17aa8c91a05a1c5f1b4035a47fda97c92e27e0ceda278c204fbf13c9a4e2b"
+    },
+    {
+      "path": "tests/test_local_recipe_library.py",
+      "sha256": "0256aff069f3b789b19f2b258d45f9397027d9ceab90016f0d787cde00f943eb"
+    },
+    {
+      "path": "tests/test_pipeline_parallel.py",
+      "sha256": "ca01a973afccff16de501f4d0083864020e8abdc3814b660cbd5ff92977e4d19"
+    },
+    {
+      "path": "tests/test_vision_benchmark_scoring.py",
+      "sha256": "c5997e0df9d6b05a3953d43e189b8d9c36a6dff49226f71d831b3b7371a9ecca"
+    },
+    {
+      "path": "tests/test_visual_sampling.py",
+      "sha256": "0ad552c909fb5f30e794eee9e04be1bd026aed010499f7fae9372dc616b21334"
+    },
+    {
+      "path": "transcriber.py",
+      "sha256": "6b47ce3e14b630060876246ca98e3d671b097b8500ce5c00fd547a7e423f2211"
+    },
+    {
+      "path": "ui/frontend/src/components/comment-regenerator.tsx",
+      "sha256": "764d8ae6187f28bef651e4e81c7a0b72d52037b3870d65673bc4cb6757e112e9"
+    },
+    {
+      "path": "ui/frontend/src/components/recipe-edit-form.tsx",
+      "sha256": "da98337b3fbb1009c970865623201490b8d1aa25c401983b06f29412f3238002"
+    },
+    {
+      "path": "ui/frontend/src/components/recipe-preview-host.tsx",
+      "sha256": "26f044b487b6851beb5615486168062b6913f9aabf07b86d5c6a2b4b6d1c74cb"
+    },
+    {
+      "path": "ui/frontend/src/components/recipe-view.tsx",
+      "sha256": "ec9480a56f3015cb17962730c5237277a0bbff3a5abc0e727b83011c1d549e40"
+    },
+    {
+      "path": "ui/frontend/src/lib/api.ts",
+      "sha256": "3f8e59c26d46097314af776defd45c717005617b8df4cc8ce20918fcf0a326cc"
+    },
+    {
+      "path": "ui/frontend/src/lib/recipe-changes.ts",
+      "sha256": "d6eff0b1ce8cb4340cc6974c78dfe1069be185399932a7d33e7ea1ae5f5aae39"
+    },
+    {
+      "path": "ui/frontend/src/pages/library-page.tsx",
+      "sha256": "9795e42c3b6e864630db009c2ecd51cb4bf6b482bee7265341db0801751cece6"
+    },
+    {
+      "path": "ui/frontend/src/pages/tasks-page.tsx",
+      "sha256": "9108fe3d8e6479319cfb399fb1b8e4a2085c547ad22c0f8ddb1fef64a26f80b9"
+    },
+    {
+      "path": "ui/recipe_library.py",
+      "sha256": "39e249ecfcab3e3a3acf18e332a1ba180fe8ee71642a1462a579b60d73dbfd26"
+    }
+  ]
+}

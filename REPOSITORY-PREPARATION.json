@@ -1,0 +1,27 @@
+{
+  "verified_original_files": 289,
+  "relocated_workflows": [
+    {
+      "source": ".github\\workflows\\ci.yml",
+      "prepared": "docs\\upstream-workflows\\ci.yml"
+    },
+    {
+      "source": ".github\\workflows\\deploy.yml",
+      "prepared": "docs\\upstream-workflows\\deploy.yml"
+    },
+    {
+      "source": ".github\\workflows\\release-apk.yml",
+      "prepared": "docs\\upstream-workflows\\release-apk.yml"
+    },
+    {
+      "source": ".github\\workflows\\release.yml",
+      "prepared": "docs\\upstream-workflows\\release.yml"
+    }
+  ],
+  "reason": "Preserve upstream deployment workflows without triggering Docker Hub publication or external deployment from this backup repository.",
+  "relocated_readme": {
+    "source": "README.md",
+    "prepared": "docs/UPSTREAM-README.md"
+  },
+  "repository_front_page": "README.md (Japanese operational guide)"
+}

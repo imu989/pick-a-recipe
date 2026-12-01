@@ -1,0 +1,173 @@
+[
+  {
+    "id": "clear-japanese",
+    "title": "鶏肉の照り焼き",
+    "lines": [
+      "鶏もも肉 200g",
+      "☆醤油 大さじ1",
+      "☆みりん 大さじ1",
+      "砂糖 小さじ1",
+      "",
+      "肉を焼き、☆を加えて煮る。"
+    ],
+    "font_size": 34,
+    "expected": [
+      {
+        "food": "鶏もも肉",
+        "aliases": [
+          "鶏肉"
+        ],
+        "quantity": "200",
+        "unit": "g",
+        "group": ""
+      },
+      {
+        "food": "醤油",
+        "aliases": [
+          "しょうゆ",
+          "醬油"
+        ],
+        "quantity": "1",
+        "unit": "大さじ",
+        "group": "☆"
+      },
+      {
+        "food": "みりん",
+        "quantity": "1",
+        "unit": "大さじ",
+        "group": "☆"
+      },
+      {
+        "food": "砂糖",
+        "quantity": "1",
+        "unit": "小さじ",
+        "group": ""
+      }
+    ]
+  },
+  {
+    "id": "groups-and-missing",
+    "title": "豚こまの合わせ調味料炒め",
+    "lines": [
+      "豚こま 150g",
+      "☆しょうゆ 大さじ1/2",
+      "☆酒 大さじ1",
+      "★みそ 小さじ2",
+      "★砂糖 （分量記載なし）",
+      "にんにく 適量",
+      "",
+      "☆と★は別々に合わせる。"
+    ],
+    "font_size": 30,
+    "expected": [
+      {
+        "food": "豚こま",
+        "aliases": [
+          "豚肉",
+          "豚こま肉"
+        ],
+        "quantity": "150",
+        "unit": "g",
+        "group": ""
+      },
+      {
+        "food": "しょうゆ",
+        "aliases": [
+          "醤油",
+          "醬油"
+        ],
+        "quantity": "1/2",
+        "unit": "大さじ",
+        "group": "☆"
+      },
+      {
+        "food": "酒",
+        "aliases": [
+          "料理酒"
+        ],
+        "quantity": "1",
+        "unit": "大さじ",
+        "group": "☆"
+      },
+      {
+        "food": "みそ",
+        "aliases": [
+          "味噌"
+        ],
+        "quantity": "2",
+        "unit": "小さじ",
+        "group": "★"
+      },
+      {
+        "food": "砂糖",
+        "quantity": "",
+        "unit": "",
+        "group": "★"
+      },
+      {
+        "food": "にんにく",
+        "aliases": [
+          "ニンニク"
+        ],
+        "quantity": "適量",
+        "unit": "",
+        "group": ""
+      }
+    ]
+  },
+  {
+    "id": "small-range-and-unknown",
+    "title": "卵焼き（2人分）",
+    "lines": [
+      "卵 2個",
+      "☆水 30ml",
+      "☆白だし 小さじ1〜2",
+      "油 （分量記載なし）",
+      "青ねぎ 少々",
+      "",
+      "卵と☆を混ぜて焼く。"
+    ],
+    "font_size": 23,
+    "expected": [
+      {
+        "food": "卵",
+        "aliases": [
+          "たまご"
+        ],
+        "quantity": "2",
+        "unit": "個",
+        "group": ""
+      },
+      {
+        "food": "水",
+        "quantity": "30",
+        "unit": "ml",
+        "group": "☆"
+      },
+      {
+        "food": "白だし",
+        "quantity": "1〜2",
+        "unit": "小さじ",
+        "group": "☆"
+      },
+      {
+        "food": "油",
+        "aliases": [
+          "サラダ油"
+        ],
+        "quantity": "",
+        "unit": "",
+        "group": ""
+      },
+      {
+        "food": "青ねぎ",
+        "aliases": [
+          "青ネギ"
+        ],
+        "quantity": "少々",
+        "unit": "",
+        "group": ""
+      }
+    ]
+  }
+]

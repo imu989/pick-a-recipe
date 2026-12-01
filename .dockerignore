@@ -1,0 +1,49 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv
+venv
+ENV
+env
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Project specific
+tmp/
+backups/
+data/
+*.db
+.flask_secret_key
+.env
+**/.env*
+**/*.env
+**/*.env.local
+**/.flask_secret_key
+**/*cookies*.txt
+**/*.pem
+**/*.key
+**/*.jks
+**/*.keystore
+*.log
+
+# Documentation
+*.md
+!README.md
+
+# Plans
+plans/
+
+# Frontend build artifacts (rebuilt inside the image via node-build stage)
+ui/frontend/node_modules
+ui/frontend/dist

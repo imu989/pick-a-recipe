@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: この改良版の説明と確認事項
+    url: https://github.com/imu989/pick-a-recipe/blob/main/README.md
+    about: この改良版の問題はこのリポジトリで扱います。上流プロジェクトへ自動転送しません。

@@ -1,0 +1,28 @@
+Pick-a-Recipe upstream notice
+
+Upstream project: pickeld/pick-a-recipe
+https://github.com/pickeld/pick-a-recipe
+
+The upstream README declares:
+"MIT License - see LICENSE file for details."
+
+Declaration introduced in:
+https://github.com/pickeld/pick-a-recipe/commit/38e358b85ffd302a8c4791e3d7c2d97d65c80897
+
+Reviewed upstream revision:
+73acd6f20c309aae524282a8b82507ddc9d09f18
+
+The upstream README is preserved in docs/UPSTREAM-README.md. The source
+snapshot did not include a separate upstream LICENSE file or copyright
+notice. No upstream copyright holder name or year has been invented.
+The LICENSE file supplies the standard MIT permission and warranty text;
+it is not presented as a recovered upstream file. The imu989 copyright
+line covers modifications only, not ownership of the original code.
+
+This repository adds standalone recipe storage, Japanese presentation,
+processing metrics, visual sampling changes, comment-based regeneration,
+and recipe change previews. Development and documentation used Codex.
+See README.md and ATTRIBUTION.md for scope and source references.
+
+Third-party dependencies, AI models, external data and downloaded media
+retain their own licenses and terms. They are not relicensed by this notice.

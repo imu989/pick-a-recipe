@@ -1,0 +1,25 @@
+services:
+  pick-a-recipe:
+    build: .
+    image: pick-a-recipe:standalone
+    container_name: pick-a-recipe
+    restart: unless-stopped
+    ports:
+      - "5006:5006"
+    environment:
+      HOST: 0.0.0.0
+      PORT: "5006"
+      TZ: Asia/Tokyo
+      PICK_A_RECIPE_STANDALONE: "true"
+      FLASK_SECRET_KEY: ${FLASK_SECRET_KEY:-}
+      AUTH_MODE: ${AUTH_MODE:-local}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      HF_HUB_CACHE: /app/data/model-cache/huggingface/hub
+    volumes:
+      - recipe-data:/app/data
+      - recipe-data:/tmp
+
+volumes:
+  recipe-data:
+    external: true
+    name: pick-a-recipe-data
